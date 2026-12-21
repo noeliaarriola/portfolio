@@ -14,6 +14,11 @@
   to = "/imprenta/index.html"
   status = 200
 
+[[redirects]]
+  from = "/imprenta/privacidad"
+  to = "/imprenta/privacidad/index.html"
+  status = 200
+
 # Single-page app: every route serves index.html
 [[redirects]]
   from = "/*"

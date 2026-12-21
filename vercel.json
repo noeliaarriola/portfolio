@@ -29,6 +29,14 @@
       "destination": "/imprenta/index.html"
     },
     {
+      "source": "/imprenta/privacidad",
+      "destination": "/imprenta/privacidad/index.html"
+    },
+    {
+      "source": "/imprenta/privacidad/",
+      "destination": "/imprenta/privacidad/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

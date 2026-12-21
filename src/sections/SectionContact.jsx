@@ -37,7 +37,7 @@ export default function SectionContact() {
           <div className="contact-links">
             <div className="link-item">
               <span className="link-label">{t.contact.email}</span>
-              <a href="mailto:noelia.arriola.03@gmail.com" className="contact-link">
+              <a href="mailto:noelia.arriola.1@gmail.com" className="contact-link">
                 {t.contact.contactMe} <Arrow />
               </a>
             </div>
