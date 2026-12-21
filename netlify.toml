@@ -8,6 +8,12 @@
   to = "/appbit/index.html"
   status = 200
 
+# Print-file service landing page (static page in public/imprenta)
+[[redirects]]
+  from = "/imprenta"
+  to = "/imprenta/index.html"
+  status = 200
+
 # Single-page app: every route serves index.html
 [[redirects]]
   from = "/*"

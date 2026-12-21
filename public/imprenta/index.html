@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preparar archivos para imprenta: menús, talonarios y facturas | Noel A.</title>
+<meta name="description" content="Preparo archivos para imprenta y ajusto menús, talonarios, facturas y etiquetas. CMYK, sangrado, medidas y PDF final en 48 horas laborables.">
+<link rel="canonical" href="https://www.noel-a.me/imprenta">
+<meta property="og:title" content="Preparar archivos para imprenta">
+<meta property="og:description" content="Menús, talonarios, facturas y etiquetas ajustados y listos para imprimir, en 48 horas laborables.">
+<meta property="og:url" content="https://www.noel-a.me/imprenta">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..1000&family=Instrument+Serif:ital@0;1&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Preparación de archivos para imprenta","serviceType":"Preimpresión y arte final","areaServed":"ES","availableLanguage":"es","provider":{"@type":"Person","name":"Noelia Limp A.","url":"https://www.noel-a.me"}}</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#0a0a0a,#efefef);--mute:light-dark(#5e5e5e,#a6a6a6);--line:light-dark(#0a0a0a1f,#efefef26);--red:light-dark(#d2321e,#ff6a52);--serif:"PP Editorial New","Instrument Serif",Georgia,serif;--jp:"Noto Serif JP",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit}
+h2{font-size:clamp(34px,5vw,60px);font-weight:750;letter-spacing:-.03em;line-height:1.04;text-wrap:balance}
+em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.01em}
+.lab{font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.sec{display:grid;grid-template-columns:148px minmax(0,1fr) 76px;border-top:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.rail{border-right:1px solid var(--line);padding:32px 24px}.rail b{display:block;font:400 26px/1 var(--jp);margin-bottom:18px;color:var(--ink)}
+.jp{border-left:1px solid var(--line);padding:32px 0;display:flex;justify-content:center;overflow:hidden}
+.jp span{writing-mode:vertical-rl;font:400 24px/1.2 var(--jp);letter-spacing:.2em;white-space:nowrap}
+.main{padding:clamp(56px,9vw,128px) clamp(18px,4vw,56px)}
+.paper{color-scheme:light}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid var(--ink);font-size:15px;font-weight:600;text-decoration:none;background:none;color:var(--ink);font-family:inherit;cursor:pointer;transition:background .3s,color .3s}
+.btn.on,.btn:hover{background:var(--ink);color:var(--bg)}.btn.on:hover{background:var(--red);border-color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:900px){.sec{grid-template-columns:minmax(0,1fr)}.jp{display:none}.rail{border-right:0;padding:24px 18px 0;display:flex;gap:14px;align-items:baseline}.rail b{margin:0}.main{padding-top:36px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px;padding:0 clamp(18px,3vw,30px)}
+header>a{font-weight:800;letter-spacing:.08em;text-decoration:none;font-size:15px;white-space:nowrap}
+nav{display:flex;gap:clamp(14px,3vw,36px)}nav a{font-size:14px;text-decoration:none;padding:12px 0;background:linear-gradient(var(--ink),var(--ink)) 0 80%/0 1px no-repeat;transition:background-size .35s}nav a:hover{background-size:100% 1px}
+@media(max-width:560px){nav a:not(:last-child){display:none}}
+</style>
+<header><a href="https://www.noel-a.me">NOEL A.</a><nav aria-label="Secciones"><a href="#servicio">Servicio</a><a href="#ejemplos">Ejemplos</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav></header>
+
+<main>
+<style>
+#inicio{border-top:0;min-height:calc(100svh - 60px)}
+#inicio .rail{display:flex;flex-direction:column;justify-content:space-between}
+#inicio .main{position:relative;padding-block:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:space-between;gap:24px;overflow:hidden}
+h1{font-size:clamp(46px,min(10.2vw,15.5vh),150px);font-weight:1000;letter-spacing:-.055em;line-height:.88;text-transform:uppercase;position:relative}
+h1 span{display:block;overflow:hidden;padding:.06em .06em .05em 0;margin-bottom:-.08em}h1 i{display:block;font-style:normal}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero p{font:italic 400 clamp(22px,2.3vw,30px)/1.28 var(--serif);max-width:24em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cmp{position:relative;--p:50%}
+.box{position:relative;aspect-ratio:5/4;overflow:hidden}
+.box canvas,.box svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.box canvas{image-rendering:pixelated;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.box svg{clip-path:inset(0 0 0 var(--p))}
+.cmp::after{content:"";position:absolute;top:0;bottom:var(--cap,0px);left:var(--p);width:1px;background:var(--red);pointer-events:none}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.cmp:focus-within .box{outline:2px solid var(--red);outline-offset:3px}
+.cap{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding-top:10px}
+#g .box{margin-top:clamp(-170px,-9vw,0px)}
+:root[data-theme=dark] #g .box{filter:invert(1) hue-rotate(180deg)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #g .box{filter:invert(1) hue-rotate(180deg)}}
+@media(max-width:900px){#inicio .rail{display:none}}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}#g{order:-1}#g .box{margin-top:0;aspect-ratio:4/3}}
+</style>
+<section class="sec" id="inicio">
+ <div class="rail lab"><span>Menús<br><br>Talonarios<br><br>Facturas<br><br>Etiquetas<br><br>Flyers</span></div>
+ <div class="main">
+  <h1><span><i>Archivos</i></span><span><i>listos para</i></span><span><i>imprimir.</i></span></h1>
+  <div class="hero">
+   <div><p>Preparo y ajusto documentos para imprentas: menús, talonarios, facturas y etiquetas. En 48 horas laborables.</p>
+    <div class="cta"><a class="btn on" href="#contacto">Resolver un archivo</a><a class="btn" href="#ejemplos">Ver ejemplos</a></div></div>
+   <figure class="cmp" id="g" style="--cap:32px"><div class="box"><canvas></canvas><svg viewBox="0 0 600 480" role="img" aria-label="Grulla de origami: desordenada en píxeles a la izquierda, nítida a la derecha"></svg></div>
+    <input type="range" id="r0" min="0" max="100" value="50" aria-label="Comparar el archivo recibido y el archivo preparado"><figcaption class="cap"><span>Lo que te llega</span><span>Lo que necesitas</span></figcaption></figure>
+  </div>
+ </div>
+ <div class="jp"><span lang="ja" title="Preparación de datos para imprenta">入稿データ制作</span></div>
+</section>
+
+<style>
+.mq{border-top:1px solid var(--line);overflow:hidden;padding:26px 0;white-space:nowrap}
+.mq div{font-size:clamp(34px,6vw,84px);font-weight:900;letter-spacing:-.04em;line-height:1.1;width:max-content}
+.mq div+div{font:italic 400 clamp(32px,5.6vw,78px)/1.15 var(--serif);letter-spacing:-.01em;color:var(--mute)}
+</style>
+<div class="mq" aria-hidden="true"><div>Menús — Talonarios — Facturas — Etiquetas — Flyers — Tarjetas — Menús — Talonarios</div><div>ajustar medidas, pasar a CMYK, añadir sangrado, trazar textos, revisar, exportar, ajustar medidas</div></div>
+
+<style>
+#proceso{height:380vh;grid-template-rows:100%}
+.pin{position:sticky;top:60px;height:calc(100svh - 60px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,64px);align-items:center;padding:24px clamp(18px,4vw,56px)}
+#proceso .jp{overflow:visible}#proceso .rail>*,#proceso .jp>*{position:sticky;top:92px;height:max-content}
+.steps{display:grid;gap:clamp(12px,2.6vh,26px)}
+.steps li{padding-left:22px;position:relative;color:var(--mute);transition:color .4s}
+.steps li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border:1px solid var(--ink);background:var(--bg);transition:background .4s,transform .4s}
+.steps li.on{color:var(--ink)}.steps li.on::before{background:var(--red);border-color:var(--red);transform:rotate(45deg)}
+.steps h3{font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em;line-height:1.15;margin-bottom:4px}
+.steps p{font-size:16px;line-height:1.45;max-width:32em}
+.pin h2{margin-bottom:clamp(18px,4vh,40px);font-size:clamp(30px,3.8vw,52px)}
+.stage{position:relative;aspect-ratio:5/4;width:100%;max-height:72svh;justify-self:center}
+.stage canvas,.stage svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.stage canvas{image-rendering:pixelated;object-fit:contain}
+.stage g{mix-blend-mode:multiply}.stage{isolation:isolate}
+@media(max-width:900px){.pin{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:14px;align-content:start}.stage{order:-1;max-height:36svh;width:auto;height:36svh}.pin h2{display:none}.steps p{font-size:15px;line-height:1.35}#proceso .rail{position:absolute;visibility:hidden}}
+@media(max-width:900px) and (max-height:700px){.steps li:not(.on) p{display:none}}
+@media(prefers-reduced-motion:reduce){#proceso{height:auto}.pin{position:static;height:auto;padding-block:64px}}
+</style>
+<section class="sec paper" id="proceso">
+ <div class="rail lab"><div><b>01</b>Qué le pasa a tu archivo</div></div>
+ <div><div class="pin">
+  <div><h2>De un archivo con problemas <em>a la plancha.</em></h2>
+  <ol class="steps">
+   <li class="on"><h3>Llega como puede</h3><p>Un Word, un PDF sin sangrado, colores RGB o medidas que no coinciden.</p></li>
+   <li><h3>Se ajusta</h3><p>Medidas, márgenes, textos trazados e imágenes en su sitio.</p></li>
+   <li><h3>Se pasa a CMYK</h3><p>Colores y negros revisados según el perfil de tu máquina.</p></li>
+   <li><h3>Sale listo</h3><p>Sangrado, marcas de corte y PDF final para que lo apruebes.</p></li>
+  </ol></div>
+  <div class="stage" id="stage" role="img" aria-label="Una grulla de origami pasa de píxeles a líneas ordenadas, luego a cuatro tintas y por último a un archivo con marcas de corte"><canvas></canvas><svg viewBox="0 0 600 480"></svg></div>
+ </div></div>
+ <div class="jp"><span lang="ja" title="Separación de tintas">色分解</span></div>
+</section>
+
+<style>
+.rows{margin-top:clamp(32px,5vw,64px);border-bottom:1px solid var(--line)}
+.rows li{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) minmax(0,.6fr);gap:8px 32px;padding:26px 0;align-items:baseline;transition:padding .45s,background .3s}
+.rows li:hover{padding-left:20px;background:light-dark(#f5f5f5,#171717)}
+.rows h3{font-size:clamp(21px,2.1vw,28px);letter-spacing:-.02em;line-height:1.15}
+.rows span{font:italic 400 21px/1.2 var(--serif);color:var(--mute);text-align:right}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px 64px;margin-top:clamp(40px,6vw,80px)}
+.two h3{font-size:22px;margin-bottom:12px}.two li{padding:9px 0;border-top:1px solid var(--line)}
+@media(max-width:760px){.rows li{grid-template-columns:minmax(0,1fr)}.rows span{text-align:left}}
+</style>
+<section class="sec" id="servicio">
+ <div class="rail lab"><b>02</b>Servicio</div>
+ <div class="main"><h2>Preparo el archivo. <em>Tú produces.</em></h2>
+  <ul class="rows">
+   <li><h3>Preparar archivos para imprenta</h3><p>CMYK, sangrado, marcas de corte, textos trazados y negros revisados.</p><span>PDF final</span></li>
+   <li><h3>Ajustar documentos</h3><p>Menús, facturas, talonarios, planillas y etiquetas, con márgenes, tablas y textos bien alineados.</p><span>AI, PDF</span></li>
+   <li><h3>Cambiar datos</h3><p>Precios, teléfonos, direcciones o fechas en un archivo que ya tienes.</p><span>Tu formato</span></li>
+   <li><h3>Adaptar a otras medidas</h3><p>El mismo diseño en A4, A5, tarjeta o el tamaño que use tu máquina.</p><span>AI, PDF</span></li>
+   <li><h3>Revisar antes de imprimir</h3><p>Resolución, fuentes, colores y sangrado, con una lista clara de lo que falla.</p><span>Informe breve</span></li>
+  </ul>
+  <div class="two"><div><h3>Incluye</h3><ul><li>Revisión según las especificaciones de tu taller</li><li>Una ronda de cambios</li><li>PDF para aprobar antes de producir</li><li>Vectorizar un logo sencillo, si el documento lo necesita</li></ul></div>
+  <div><h3>No incluye</h3><ul><li>Crear logos o diseños desde cero</li><li>Redibujar logos complejos o ilustraciones</li><li>Retoque de fotografías</li><li>La impresión ni la producción</li></ul></div></div>
+ </div>
+ <div class="jp"><span lang="ja" title="Servicio">仕事</span></div>
+</section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.5vw,36px);margin-top:clamp(32px,5vw,64px);align-items:start}
+.gal .box{background:#f3f3f3;aspect-ratio:4/5}.gal .cmp{--cap:0px}.gal .cmp::after{bottom:auto;height:var(--h,100%)}
+.box .a{clip-path:inset(0 calc(100% - var(--p)) 0 0)}.gal h3{font-size:20px;margin-top:14px;line-height:1.2}.gal p{font-size:15px;color:var(--mute)}
+.note{margin-top:28px;font-size:15px;color:var(--mute)}
+@media(min-width:761px){.gal>:nth-child(2){margin-top:70px}.gal>:nth-child(3){margin-top:24px}}
+@media(max-width:760px){.gal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec paper" id="ejemplos">
+ <div class="rail lab"><b>03</b>Antes y después</div>
+ <div class="main"><h2>Desliza <em>y compara.</em></h2>
+  <div class="gal">
+   <article><div class="cmp"><div class="box"><svg class="a" viewBox="0 0 300 375" aria-hidden="true"><rect x="45" y="45" width="210" height="285" fill="#fff36b"/><g font-family="Arial,sans-serif" fill="#1033ff"><text x="58" y="92" font-size="35" font-weight="700" transform="rotate(-3 58 92)">MENU DEL DIA</text><text x="50" y="138" font-size="17">Gazpacho</text><text x="196" y="142" font-size="17" fill="#ff1fd0">6,50</text><text x="66" y="170" font-size="21">Croquetas</text><text x="226" y="168" font-size="21" fill="#ff1fd0">8,00</text><text x="47" y="214" font-size="16">Tortilla</text><text x="186" y="210" font-size="16" fill="#ff1fd0">7,50</text><text x="72" y="240" font-size="22">Pulpo</text><text x="214" y="246" font-size="22" fill="#ff1fd0">16,00</text><text x="55" y="290" font-size="18">Flan</text><text x="232" y="287" font-size="18" fill="#ff1fd0">5,00</text></g></svg><svg viewBox="0 0 300 375" role="img" aria-label="Menú de muestra alineado y con marcas de corte"><rect x="37" y="37" width="226" height="301" fill="#fff"/><text x="150" y="104" text-anchor="middle" font-size="42" font-family="Instrument Serif,Georgia,serif" font-style="italic">Menú</text><g font-family="DM Sans,sans-serif" font-size="15" font-weight="500"><text x="66" y="152">Gazpacho</text><text x="234" y="152" text-anchor="end">6,50</text><path d="M66 161H234" stroke="#0a0a0a" stroke-width=".6"/><text x="66" y="185">Croquetas</text><text x="234" y="185" text-anchor="end">8,00</text><path d="M66 194H234" stroke="#0a0a0a" stroke-width=".6"/><text x="66" y="218">Tortilla</text><text x="234" y="218" text-anchor="end">7,50</text><path d="M66 227H234" stroke="#0a0a0a" stroke-width=".6"/><text x="66" y="251">Pulpo</text><text x="234" y="251" text-anchor="end">16,00</text><path d="M66 260H234" stroke="#0a0a0a" stroke-width=".6"/><text x="66" y="284">Flan</text><text x="234" y="284" text-anchor="end">5,00</text><path d="M66 293H234" stroke="#0a0a0a" stroke-width=".6"/></g><rect x="37" y="37" width="226" height="301" fill="none" stroke="#d2321e" stroke-dasharray="4 4"/><path d="M45 18v16M18 45h16M255 18v16M282 45h-16M45 357v-16M18 330h16M255 357v-16M282 330h-16" stroke="#0a0a0a" stroke-width="1.2"/></svg></div><input type="range" id="r1" min="0" max="100" value="50" aria-label="Comparar menú"></div><h3>Menú</h3><p>Textos alineados, colores y sangrado</p></article>
+   <article><div class="cmp"><div class="box"><svg class="a" viewBox="0 0 300 375" aria-hidden="true"><rect x="45" y="45" width="210" height="285" fill="#dcdad2"/><g transform="rotate(-3 150 190)" font-family="Arial,sans-serif" fill="#555"><text x="56" y="86" font-size="23">FACTURA</text><text x="190" y="80" font-size="13">N. 123</text><g fill="none" stroke="#777" stroke-width="2.4"><path d="M54 122H232M58 150H250M52 182H226M56 206H246M54 242H238M58 122V240M150 126V246M196 118V236"/></g><text x="64" y="141" font-size="15">Concepto</text><text x="153" y="143" font-size="13">Cant</text><text x="198" y="140" font-size="16">Importe</text><text x="150" y="285" font-size="19">TOTAL</text></g></svg><svg viewBox="0 0 300 375" role="img" aria-label="Factura de muestra con tabla ordenada y marcas de corte"><rect x="37" y="37" width="226" height="301" fill="#fff"/><g font-family="DM Sans,sans-serif"><text x="62" y="84" font-size="21" font-weight="800">Factura</text><text x="238" y="84" text-anchor="end" font-size="13" font-weight="600" fill="#d2321e">N.º 000123</text><rect x="62" y="112" width="176" height="24" fill="#0a0a0a"/><g font-size="11" font-weight="600" fill="#fff"><text x="69" y="128">Concepto</text><text x="153" y="128">Cant.</text><text x="231" y="128" text-anchor="end">Importe</text></g><path d="M62 136V256H238V136M62 160H238M62 184H238M62 208H238M62 232H238M146 136V256M188 136V256" fill="none" stroke="#0a0a0a" stroke-width=".8"/><text x="150" y="288" font-size="15" font-weight="800">Total</text><path d="M188 291H238" stroke="#0a0a0a"/></g><rect x="37" y="37" width="226" height="301" fill="none" stroke="#d2321e" stroke-dasharray="4 4"/><path d="M45 18v16M18 45h16M255 18v16M282 45h-16M45 357v-16M18 330h16M255 357v-16M282 330h-16" stroke="#0a0a0a" stroke-width="1.2"/></svg></div><input type="range" id="r2" min="0" max="100" value="50" aria-label="Comparar talonario de facturas"></div><h3>Talonario de facturas</h3><p>Tabla recta, numeración y márgenes</p></article>
+   <article><div class="cmp"><div class="box"><svg class="a" viewBox="0 0 300 375" aria-hidden="true"><rect x="45" y="45" width="210" height="285" fill="#fff"/><rect x="53" y="55" width="190" height="266" fill="#ff3b1f"/><g font-family="Arial,sans-serif" fill="#00f0ff"><text x="55" y="128" font-size="66" font-weight="700" textLength="196" lengthAdjust="spacingAndGlyphs">MIEL</text><text x="54" y="160" font-size="19">de romero artesana</text><text x="176" y="318" font-size="26">500 g</text></g><g fill="#ffd400"><rect x="110" y="190" width="13" height="13"/><rect x="123" y="190" width="13" height="13"/><rect x="136" y="190" width="13" height="13"/><rect x="97" y="203" width="13" height="13"/><rect x="149" y="203" width="13" height="13"/><rect x="97" y="216" width="13" height="13"/><rect x="149" y="216" width="13" height="13"/><rect x="97" y="229" width="13" height="13"/><rect x="149" y="229" width="13" height="13"/><rect x="110" y="242" width="13" height="13"/><rect x="123" y="242" width="13" height="13"/><rect x="136" y="242" width="13" height="13"/></g></svg><svg viewBox="0 0 300 375" role="img" aria-label="Etiqueta de miel de muestra con sangrado y línea de corte"><rect x="37" y="37" width="226" height="301" fill="#d2321e"/><rect x="45" y="45" width="210" height="285" rx="16" fill="none" stroke="#fff" stroke-dasharray="4 4"/><g fill="#fff"><text x="150" y="128" text-anchor="middle" font-size="62" font-family="Instrument Serif,Georgia,serif" font-style="italic">Miel</text><text x="150" y="154" text-anchor="middle" font-size="14" font-weight="600" font-family="DM Sans,sans-serif">de romero artesana</text><text x="150" y="304" text-anchor="middle" font-size="16" font-weight="800" font-family="DM Sans,sans-serif">500 g</text></g><g fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><polygon points="150.0,179.0 168.2,189.5 168.2,210.5 150.0,221.0 131.8,210.5 131.8,189.5"/><polygon points="131.8,210.5 150.0,221.0 150.0,242.0 131.8,252.5 113.6,242.0 113.6,221.0"/><polygon points="168.2,210.5 186.4,221.0 186.4,242.0 168.2,252.5 150.0,242.0 150.0,221.0"/></g><path d="M45 18v16M18 45h16M255 18v16M282 45h-16M45 357v-16M18 330h16M255 357v-16M282 330h-16" stroke="#0a0a0a" stroke-width="1.2"/></svg></div><input type="range" id="r3" min="0" max="100" value="50" aria-label="Comparar etiqueta"></div><h3>Etiqueta</h3><p>Color a CMYK, sangrado y línea de corte</p></article>
+  </div>
+  <p class="note">Ejemplos de muestra, con documentos inventados.</p>
+ </div>
+ <div class="jp"><span lang="ja" title="Antes y después">前と後</span></div>
+</section>
+
+<style>
+#plazo{overflow:hidden}
+#plazo .main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px clamp(28px,5vw,80px);align-items:center}
+.big{font-size:clamp(150px,27vw,400px);font-weight:1000;letter-spacing:-.08em;line-height:.8}
+.big small{display:block;font:italic 400 clamp(28px,3.4vw,50px)/1.1 var(--serif);letter-spacing:0;margin-top:.5em}
+.how li{padding:20px 0;border-top:1px solid var(--line)}.how h3{font-size:22px;line-height:1.2;margin-bottom:4px}
+@media(max-width:760px){#plazo .main{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="plazo">
+ <div class="rail lab"><b>04</b>Cómo trabajamos</div>
+ <div class="main"><div class="big" data-y="-50">48<small>horas laborables</small></div>
+  <ol class="how"><li><h3>Me cuentas el problema</h3><p>Con el archivo, la medida final, el material y las especificaciones de tu taller.</p></li><li><h3>Lo reviso y te confirmo</h3><p>Si es más complejo de lo habitual, te paso presupuesto antes de empezar.</p></li><li><h3>Lo preparo</h3><p>Todo por escrito, sin llamadas. Trabajo en remoto desde Brasil.</p></li><li><h3>Apruebas el PDF</h3><p>Nada va a máquina sin tu visto bueno.</p></li></ol></div>
+ <div class="jp"><span lang="ja" title="Plazo de entrega">納期</span></div>
+</section>
+
+<style>
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:clamp(19px,1.9vw,24px);font-weight:650;letter-spacing:-.015em;line-height:1.25}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-weight:300;font-size:30px;line-height:.9;transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 48px 26px 0;max-width:62ch}.faq{margin-top:clamp(28px,4vw,56px)}
+</style>
+<section class="sec" id="preguntas">
+ <div class="rail lab"><b>05</b>Preguntas</div>
+ <div class="main"><h2>Antes de <em>empezar.</em></h2><div class="faq">
+  <details open><summary>¿Qué necesita un archivo para ir a imprenta?</summary><p>Lo habitual es CMYK, sangrado, textos trazados e imágenes con resolución suficiente. Cada taller tiene sus medidas, así que trabajo con las tuyas.</p></details>
+  <details><summary>¿Puedes ajustar un menú o una factura hechos en Word?</summary><p>Sí. Reviso medidas, márgenes, fuentes y colores, y te devuelvo un PDF preparado para tu máquina.</p></details>
+  <details><summary>¿También vectorizas logos?</summary><p>Solo los sencillos, como parte de un documento. Si es una ilustración o un logo con mucho detalle, te lo digo antes de empezar.</p></details>
+  <details><summary>¿Trabajas con talleres de forma recurrente?</summary><p>Sí. Hay un abono mensual con un número fijo de archivos, pensado para imprentas y copisterías que reciben originales sin preparar cada semana.</p></details>
+ </div></div>
+ <div class="jp"><span lang="ja" title="Preguntas">質問</span></div>
+</section>
+
+<style>
+#contacto{border-bottom:1px solid var(--line);overflow:hidden}
+#contacto h2{font-size:clamp(40px,7.4vw,104px)}
+#contacto .main{padding-bottom:0}.talk{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:36px clamp(28px,5vw,80px);margin-top:clamp(28px,4vw,56px)}
+.alt{margin-top:22px;color:var(--mute)}.alt a{color:var(--ink);font-weight:650;overflow-wrap:anywhere}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px}.w{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:600}
+.f input,.f select,.f textarea{width:100%;min-height:46px;padding:10px 0;border:0;border-bottom:1px solid var(--mute);border-radius:0;background:var(--bg);color:var(--ink);font:inherit;resize:vertical;transition:border-color .3s}
+.f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--red);box-shadow:0 1px 0 var(--red)}
+::placeholder{color:var(--mute);opacity:1}::file-selector-button{font:600 14px "DM Sans",sans-serif;background:none;color:inherit;border:1px solid var(--ink);padding:8px 14px;margin-right:14px;cursor:pointer}
+.end{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}#msg{font-size:16px;font-weight:600}.small{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.talk,form{grid-template-columns:minmax(0,1fr)}}
+.fly{position:relative;height:clamp(190px,26vw,340px);margin-top:56px}.fly svg{position:absolute;overflow:visible}
+footer{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding:24px clamp(18px,3vw,30px);font-size:14px;color:var(--mute)}
+</style>
+<section class="sec" id="contacto">
+ <div class="rail lab"><b>06</b>Contacto</div>
+ <div class="main"><h2>¿Tu archivo no está listo? <em>Lo resuelvo.</em></h2>
+  <div class="talk">
+   <div><p>El primer archivo simple lo preparo sin coste, para que veas cómo trabajo.</p><p class="alt">También puedes escribirme a<br><a href="mailto:noelia.arriola.1@gmail.com?subject=Archivo%20para%20preparar">noelia.arriola.1@gmail.com</a></p></div>
+   <form id="form" action="https://formsubmit.co/noelia.arriola.1@gmail.com" method="POST" enctype="multipart/form-data">
+    <input type="hidden" name="_subject" value="Nuevo archivo desde noel-a.me/imprenta"><input type="hidden" name="_next" value="https://www.noel-a.me/imprenta?enviado=1#contacto">
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+    <div class="f"><label for="fn">Nombre</label><input id="fn" name="nombre" autocomplete="name" required></div>
+    <div class="f"><label for="ft">Imprenta o taller</label><input id="ft" name="taller" autocomplete="organization"></div>
+    <div class="f"><label for="fe">Email</label><input id="fe" name="email" type="email" autocomplete="email" required></div>
+    <div class="f"><label for="fd">Tipo de documento</label><select id="fd" name="documento"><option>Menú o carta</option><option>Talonario o factura</option><option>Etiqueta</option><option>Flyer o tarjeta</option><option>Otro</option></select></div>
+    <div class="f w"><label for="fm">Qué necesitas</label><textarea id="fm" name="mensaje" rows="3" required placeholder="Medida final, cambios y fecha de entrega"></textarea></div>
+    <div class="f w"><label for="fa">Archivo (opcional, hasta 10 MB)</label><input id="fa" name="attachment" type="file"></div>
+    <div class="w end"><button class="btn on" type="submit">Quiero resolverlo</button><p id="msg" role="status"></p></div>
+    <p class="w small">Uso tus datos solo para responderte. El envío se hace a través de FormSubmit.</p>
+   </form>
+  </div>
+  <div class="fly" aria-hidden="true"><svg viewBox="0 0 600 480" style="width:46%;left:50%;top:-6%"></svg><svg viewBox="0 0 600 480" style="width:24%;left:22%;top:32%"></svg><svg viewBox="0 0 600 480" style="width:13%;left:4%;top:8%"></svg></div>
+ </div>
+ <div class="jp"><span lang="ja" title="Contacto">連絡先</span></div>
+</section>
+</main>
+<footer><span>© 2026 Noel A.</span><span>Preparación de archivos y documentos para imprenta</span><a href="https://www.noel-a.me">Ver portfolio UX</a></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+// Facetas de la grulla: puntos, gris del vector y valores c m y k
+const F=[
+ ['300,300 418,62 366,292','#c9c9c9',[0,.45,.4,0]],
+ ['366,292 418,62 392,268','#a9a9a9',[0,.6,.5,.08]],
+ ['222,292 38,196 246,344','#8c8c8c',[0,.8,.7,.12]],
+ ['246,344 38,196 278,392','#5a5a5a',[.1,.9,.8,.35]],
+ ['336,372 372,290 486,150','#8c8c8c',[0,.8,.7,.12]],
+ ['336,372 486,150 312,392','#5a5a5a',[.1,.9,.8,.35]],
+ ['486,150 474,180 556,196','#1c1c1c',[.2,.95,.9,.55]],
+ ['214,288 294,404 290,296','#3a3a3a',[.1,.95,.85,.4]],
+ ['290,296 294,404 378,290','#777',[0,.85,.75,.18]],
+ ['214,288 150,36 290,296','#1c1c1c',[.1,.95,.9,.3]],
+ ['290,296 150,36 344,300','#4d4d4d',[0,.9,.85,.05]]];
+const poly=(f,a)=>`<polygon points="${f[0]}" ${a}/>`;
+const grey=F.map(f=>poly(f,`fill="${f[1]}"`)).join('');
+const line=F.map(f=>poly(f,'class="ln" pathLength="1" fill="none" stroke="#0a0a0a" stroke-width="1.6" stroke-linejoin="round"')).join('');
+const pts=[...new Set(F.flatMap(f=>f[0].split(' ')))].map(p=>p.split(','));
+const nodes=pts.map(([x,y])=>`<rect class="nd" x="${x-5}" y="${y-5}" width="10" height="10" fill="#fff" stroke="#d2321e" stroke-width="2"/>`).join('');
+function pixel(cv,inner,vw,vh,w){cv.width=w;cv.height=Math.round(w*vh/vw);const im=new Image();im.onload=()=>{const c=cv.getContext('2d');c.imageSmoothingQuality='low';c.drawImage(im,0,0,cv.width,cv.height)};im.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${vw} ${vh}" width="${vw}" height="${vh}">${inner}</svg>`)}
+$('#g svg').innerHTML=grey+nodes;pixel($('#g canvas'),grey,600,480,44);
+$$('.cmp').forEach(c=>{const i=$('input',c),set=v=>c.style.setProperty('--p',v+'%');i.oninput=()=>set(i.value);c.onpointermove=e=>{if(e.pointerType!=='mouse')return;const r=c.getBoundingClientRect();i.value=(e.clientX-r.left)/r.width*100;c.dataset.touched=1;set(i.value)}});
+// Escenario del proceso
+const inks=['#00aeef','#ec008c','#ffe800','#111'],nm=['C','M','Y','K'];
+const S=$('#stage');pixel($('canvas',S),grey,600,480,44);
+$('svg',S).innerHTML=inks.map((c,i)=>`<g class="pl" id="p${i}">${F.map(f=>f[2][i]?poly(f,`fill="${c}" fill-opacity="${f[2][i]}"`):'').join('')}</g>`).join('')
+ +`<g class="wire">${line}${nodes}</g><g class="tags">${nm.map((n,i)=>`<text x="${110+i*127}" y="462" font-family="DM Sans,sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="${['#007fb0','#c4006f','#7a6a00','#111'][i]}">${n}</text>`).join('')}</g>`
+ +`<g class="crop" fill="none" stroke="#0a0a0a" stroke-width="1.5"><path d="M20-6V16M-6 20H16M580-6V16M606 20H584M20 446V424M-6 420H16M580 446V424M606 420H584"/><rect x="20" y="20" width="560" height="400" stroke="#d2321e" stroke-dasharray="6 5"/><circle cx="300" cy="446" r="8"/><path d="M286 446h28M300 432v28"/></g>`;
+$$('.fly svg').forEach((s,i)=>s.innerHTML=F.map(f=>poly(f,`fill="${i?'none':'var(--red)'}" fill-opacity="${i?0:.25+f[2][3]}" stroke="${i?'currentColor':'var(--red)'}" stroke-width="${[1.6,2.4,4][i]}" stroke-linejoin="round"`)).join(''));
+// El formulario solo se envía desde el dominio publicado
+const form=$('#form'),msg=$('#msg');
+if(new URLSearchParams(location.search).has('enviado'))msg.textContent='Recibido. Te respondo por email.';
+form.onsubmit=e=>{
+ if(($('#fa').files[0]?.size||0)>10*1024*1024){e.preventDefault();msg.textContent='El archivo supera los 10 MB. Envíame un enlace en el mensaje.';return}
+ if(!/(^|\.)noel-a\.me$/.test(location.hostname)){e.preventDefault();msg.textContent='Vista previa: el formulario funcionará en noel-a.me/imprenta.';return}
+ msg.textContent='Enviando…'};
+const li=$$('.steps li'),act=n=>li.forEach((l,i)=>l.classList.toggle('on',i===n));
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!window.gsap||calm){$('canvas',S).style.display='none';$('.wire',S).style.display=$('.tags',S).style.display='none';li.forEach(l=>l.classList.add('on'));if(!calm)$('#proceso').style.height='auto'}
+else{
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.from('h1 i',{yPercent:110,duration:1.1,ease:'power4.out',stagger:.1});
+ const g=$('#g'),o={p:100};g.style.setProperty('--p','100%');
+ gsap.to(o,{p:42,duration:1.8,delay:.5,ease:'power3.inOut',onUpdate(){if(!g.dataset.touched)g.style.setProperty('--p',o.p+'%')}});
+ gsap.from('#g .nd',{scale:0,transformOrigin:'center',duration:.4,stagger:.03,delay:1.3,ease:'back.out(3)'});
+ const scr=(t,a,x={})=>gsap.to(t,{...a,ease:'none',scrollTrigger:{trigger:x.t||t,start:x.s||'top bottom',end:x.e||'bottom top',scrub:.6}});
+ scr('#g .box',{y:-50},{t:'#inicio',s:'top top'});
+ scr('h1',{y:60},{t:'#inicio',s:'top top'});
+ gsap.fromTo('.mq div:first-child',{x:0},{x:'-22%',ease:'none',scrollTrigger:{trigger:'.mq',start:'top bottom',end:'bottom top',scrub:.6}});
+ gsap.fromTo('.mq div:last-child',{x:'-24%'},{x:'-2%',ease:'none',scrollTrigger:{trigger:'.mq',start:'top bottom',end:'bottom top',scrub:.6}});
+ $$('.jp span').forEach(s=>{if(!s.closest('#proceso'))gsap.fromTo(s,{y:-20},{y:90,ease:'none',scrollTrigger:{trigger:s.closest('.sec'),start:'top bottom',end:'bottom top',scrub:.6}})});
+ gsap.fromTo('.big',{y:80},{y:-50,ease:'none',scrollTrigger:{trigger:'#plazo',start:'top bottom',end:'bottom top',scrub:.6}});
+ [30,90,10].forEach((y,i)=>gsap.fromTo($$('.gal article')[i],{y},{y:-y/2,ease:'none',scrollTrigger:{trigger:'.gal',start:'top bottom',end:'bottom top',scrub:.6}}));
+ [[-260,50],[-160,110],[-60,200]].forEach(([a,b],i)=>gsap.fromTo($$('.fly svg')[i],{x:a,y:60},{x:b,y:0,ease:'none',scrollTrigger:{trigger:'#contacto',start:'top bottom',end:'bottom bottom',scrub:.8}}));
+ // Píxel, trazado, tintas, listo
+ const off=[[-70,-26],[-24,18],[28,-14],[74,26]];
+ gsap.set('.pl',{opacity:0});gsap.set('.tags,.crop',{opacity:0});gsap.set('#stage .nd',{scale:0,transformOrigin:'center'});gsap.set('.ln',{strokeDasharray:1,strokeDashoffset:1});
+ const t=gsap.timeline({defaults:{ease:'power1.inOut'},scrollTrigger:{trigger:'#proceso',start:'top 60px',end:'bottom bottom',scrub:.5,onUpdate:s=>act(Math.min(3,s.progress<.14?0:s.progress<.42?1:s.progress<.72?2:3))}});
+ t.to('.ln',{strokeDashoffset:0,duration:1,stagger:.05},.4).to('#stage canvas',{opacity:0,duration:.7},1.1).to('#stage .nd',{scale:1,duration:.3,stagger:.04},1.1)
+  .to('.wire',{opacity:0,duration:.5},2.7).to('.pl',{opacity:1,duration:.5},2.6);
+ off.forEach(([x,y],i)=>t.fromTo('#p'+i,{x:0,y:0},{x,y,duration:.8},2.7).to('#p'+i,{x:0,y:0,duration:.9},4.3));
+ t.to('.tags',{opacity:1,duration:.4},3).to('.tags',{opacity:0,duration:.4},4.3).to('.crop',{opacity:1,duration:.5},5).to({},{duration:.8});
+ document.fonts?.ready.then(()=>ScrollTrigger.refresh());
+}
+}
+</script>
+</body>
+</html>

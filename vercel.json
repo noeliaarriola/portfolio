@@ -21,6 +21,14 @@
       "destination": "/space-historians/index.html"
     },
     {
+      "source": "/imprenta",
+      "destination": "/imprenta/index.html"
+    },
+    {
+      "source": "/imprenta/",
+      "destination": "/imprenta/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
